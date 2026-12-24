@@ -1,0 +1,29 @@
+{
+  "name": "mcprobe",
+  "version": "1.0.0",
+  "description": "Portable Mineflayer bot CLI to connect with a Microsoft (premium) account, run commands on a Minecraft server, and save outputs to JSON.",
+  "main": "bin/mcprobe.js",
+  "bin": {
+    "mcprobe": "./bin/mcprobe.js"
+  },
+  "scripts": {
+    "start": "node bin/mcprobe.js",
+    "test": "node --test"
+  },
+  "keywords": [
+    "minecraft",
+    "mineflayer",
+    "bot",
+    "cli",
+    "microsoft-auth"
+  ],
+  "license": "GPL-3.0-only",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "commander": "^12.1.0",
+    "mineflayer": "^4.25.0",
+    "prismarine-auth": "^2.7.0"
+  }
+}

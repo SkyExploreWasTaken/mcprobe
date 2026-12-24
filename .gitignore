@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Local portable account data & Microsoft auth token cache
+.data/
+
+# Bot command output files
+output/
+
+# Environment / logs / OS files
+.env
+*.log
+.DS_Store
+Thumbs.db

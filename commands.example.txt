@@ -1,0 +1,4 @@
+# Lines starting with # and blank lines are ignored.
+# One command per line (leading / is optional, added automatically if missing).
+/version
+/plugins
