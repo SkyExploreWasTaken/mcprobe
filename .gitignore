@@ -1,6 +1,9 @@
 # Dependencies
 node_modules/
 
+# Local portable Node.js runtime
+.runtime/
+
 # Local portable account data & Microsoft auth token cache
 .data/
 

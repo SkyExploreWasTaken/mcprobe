@@ -1,3 +1,8 @@
 #!/usr/bin/env sh
 DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
-node "$DIR/bin/mcprobe.js" "$@"
+LOCAL_NODE="$DIR/.runtime/node/bin/node"
+if [ -x "$LOCAL_NODE" ]; then
+  exec "$LOCAL_NODE" "$DIR/bin/mcprobe.js" "$@"
+else
+  exec node "$DIR/bin/mcprobe.js" "$@"
+fi

@@ -16,13 +16,32 @@ A portable [Mineflayer](https://github.com/PrismarineJS/mineflayer) CLI bot that
 
 ## Setup
 
-Requires Node.js >= 18 (portable or local installation).
+### Automatic Portable Setup (Recommended)
+
+No global Node.js install is required. Run the setup script for your OS — it downloads a portable Node.js into `.runtime/node/` and installs dependencies into `node_modules/`:
+
+- **Windows:**
+  ```powershell
+  .\setup.cmd
+  ```
+  *(or `powershell -ExecutionPolicy Bypass -File .\setup.ps1`)*
+- **macOS / Linux:**
+  ```bash
+  chmod +x setup.sh mcprobe
+  ./setup.sh
+  ```
+
+After setup finishes, run `.\mcprobe <args>` (Windows) or `./mcprobe <args>` (macOS / Linux). The wrappers automatically use `.runtime/node/` when present.
+
+### Manual Setup
+
+If you already have Node.js >= 18 installed:
 
 ```bash
 npm install
 ```
 
-No global installation is performed. Run via the local wrapper:
+Run via the local wrapper:
 
 - Windows: `.\mcprobe <args>`
 - macOS / Linux: `./mcprobe <args>`
